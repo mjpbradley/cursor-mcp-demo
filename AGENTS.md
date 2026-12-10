@@ -16,25 +16,12 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 <!-- END:nextjs-agent-upgrade -->
 
-## Project Defaults & Conventions
+## Read next
 
-- **Next.js:** `16.5.x` (App Router, TypeScript, Turbopack).
-- **React Compiler:** Disabled by default (`reactCompiler` is not enabled).
-- **Styling:** Tailwind CSS v4 (`@import "tailwindcss";` in `app/globals.css`).
-- **Linting:** ESLint with `eslint-config-next`.
-- **Design System:** Follow [`DESIGN.md`](./DESIGN.md) for color tokens, typography, spacing/margin rules, and rich text styling.
+Next.js 16.5 App Router, TypeScript, Turbopack, Tailwind CSS v4. React Compiler is off. `cacheComponents` is enabled.
 
-## Next.js Documentation References
+Open the matching file and stop there. Read a deeper file only when that page names it.
 
-Always prefer the bundled version-matched docs in `node_modules/next/dist/docs/` before consulting external docs:
-
-- **Local docs index:** `node_modules/next/dist/docs/`
-- **App Router:** https://nextjs.org/docs/app
-- **Routing & Layouts:** https://nextjs.org/docs/app/getting-started/layouts-and-pages
-- **Server & Client Components:** https://nextjs.org/docs/app/getting-started/server-and-client-components
-- **Data Fetching & Caching (`cacheComponents`):** https://nextjs.org/docs/app/getting-started/fetching-data
-- **Styling with Tailwind CSS:** https://nextjs.org/docs/app/getting-started/css
-- **Fonts (`next/font`):** https://nextjs.org/docs/app/getting-started/fonts
-- **ESLint Configuration:** https://nextjs.org/docs/app/api-reference/config/eslint
-- **TypeScript Configuration:** https://nextjs.org/docs/app/api-reference/config/typescript
-
+- **Next.js implementation:** [agents/nextjs/README.md](agents/nextjs/README.md), then the bundled docs it names. Do not rely on older Next.js knowledge.
+- **UI:** [DESIGN.md](DESIGN.md).
+- **Storyblok implementation:** [agents/storyblok/README.md](agents/storyblok/README.md). For the live space, call the Storyblok MCP and follow the docs that server returns.
