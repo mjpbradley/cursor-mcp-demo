@@ -30,7 +30,7 @@ async function DraftStory({ slug }: { slug: string }) {
 
 async function PublishedStory({ slug }: { slug: string }) {
   "use cache";
-  cacheLife("seconds");
+  cacheLife("days");
   const story = await getStory(slug, "published");
   return <StoryblokBlock block={story.content} />;
 }
