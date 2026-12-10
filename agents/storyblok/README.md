@@ -12,7 +12,17 @@ Follow [@storyblok/schema](https://www.storyblok.com/docs/libraries/js/schema) a
 
 In development, the Visual Editor is always set up. Follow [Manage the Visual Editor](https://www.storyblok.com/docs/concepts/visual-editor) and the installed React SDK reference at `node_modules/@storyblok/react/dist/docs/reference.md` (`@storyblok/react` 8.x). Public copy: [@storyblok/react](https://www.storyblok.com/docs/libraries/js/react-sdk).
 
-For this App Router app, live editing uses `StoryblokPreview` from `@storyblok/react/rsc`, fed by draft content. Serve the preview over HTTPS, as the Visual Editor guide requires.
+For this App Router app, live editing uses `StoryblokPreview` from `@storyblok/react/rsc`, fed by draft content.
+
+## Local preview
+
+Local development is its own preview environment at `https://localhost:3000/`. `npm run dev` starts it with `next dev --experimental-https`. Open that URL once and accept the certificate before opening a story in the Visual Editor.
+
+The Preview Bridge for this environment is the one `StoryblokPreview` loads from `@storyblok/preview-bridge` while the page is inside the Visual Editor. Configure that bridge through the `bridgeOptions` prop. Do not add the bridge script by hand. The Next.js steps are [Visual Preview in Next.js](https://www.storyblok.com/docs/quickstarts/nextjs/visual-preview).
+
+`next.config.ts` allows the Visual Editor origin `app.storyblok.com` to reach this dev server.
+
+Keep this localhost URL as a preview environment on the space, alongside the default preview URL. When a task needs the live setting, call the Storyblok MCP and follow the docs that server returns.
 
 ## Editable blocks
 
