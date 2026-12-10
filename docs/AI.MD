@@ -12,7 +12,7 @@ Do not create any content models, components or page structures for this specifi
 ```
 
 
-#### Prompt 2: Content Model Setup - V1
+#### Prompt 2: Content Model Setup 
 ```
 TASK: CREATE THE STORYBLOK CONTENT MODEL
 

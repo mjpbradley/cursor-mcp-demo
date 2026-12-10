@@ -8,6 +8,7 @@ export const heroBlock = defineBlock({
   is_nestable: true,
   fields: [
     defineField("hero_text", { type: "text", required: true, max_length: 100 }),
+    defineField("description", { type: "text", required: true }),
     defineField("image", {
       type: "asset",
       required: true,

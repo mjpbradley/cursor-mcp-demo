@@ -11,23 +11,29 @@ export function PersonaProfile({ block, editable }: PersonaProfileProps) {
   return (
     <article
       {...editable}
-      className="flex flex-col gap-4 rounded-lg border border-border bg-surface p-6"
+      className="flex items-start gap-4 rounded-lg border border-border p-4 backdrop-blur-md"
     >
-      <h2 className="font-mono text-2xl leading-snug font-medium tracking-tight">
-        {block.header}
-      </h2>
-      <StoryblokAsset asset={block.image} sizes="(min-width: 40rem) 24rem, 100vw" />
-      <p className="font-sans text-base leading-relaxed text-foreground">
-        {block.description}
-      </p>
-      {href ? (
-        <Link
-          href={href}
-          className="font-mono text-sm text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-        >
-          {linkLabel(block.cta.cached_url)}
-        </Link>
-      ) : null}
+      <StoryblokAsset
+        asset={block.image}
+        sizes="6rem"
+        frameClassName="relative aspect-square w-24 shrink-0 overflow-hidden rounded-lg border border-border"
+      />
+      <div className="flex min-w-0 flex-1 flex-col gap-2 text-white">
+        <h2 className="font-mono text-2xl leading-snug font-medium tracking-tight">
+          {block.header}
+        </h2>
+        <p className="font-sans text-base leading-relaxed">
+          {block.description}
+        </p>
+        {href ? (
+          <Link
+            href={href}
+            className="font-mono text-sm text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            {linkLabel(block.cta.cached_url)}
+          </Link>
+        ) : null}
+      </div>
     </article>
   );
 }

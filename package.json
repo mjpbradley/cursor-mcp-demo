@@ -3,13 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --experimental-https",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
     "@storyblok/api-client": "^0.15.0",
+    "@storyblok/preview-bridge": "^2.12.1",
     "@storyblok/react": "^8.1.1",
     "@storyblok/schema": "^0.11.0",
     "next": "16.5.1",
