@@ -1,20 +1,23 @@
 import { Suspense } from "react";
 import { cacheLife, io } from "next/cache";
-import { draftMode } from "next/headers";
 import { StoryblokPreview } from "@storyblok/react/rsc";
 import { renderStory } from "@/lib/storyblok/actions";
 import { getStory } from "@/lib/storyblok/api";
 import { StoryblokBlock } from "@/lib/storyblok/components";
 
 export function StoryPage({ slug }: { slug: string }) {
-  if (process.env.NODE_ENV === "development") {
+  if (process.env.SB_VERSION === "draft") {
     return (
       <Suspense>
         <DraftStory slug={slug} />
       </Suspense>
     );
   }
-  return <PublishedStory slug={slug} />;
+  return (
+  <Suspense>
+    <PublishedStory slug={slug} />
+  </Suspense>
+  );
 }
 
 async function DraftStory({ slug }: { slug: string }) {
@@ -27,7 +30,7 @@ async function DraftStory({ slug }: { slug: string }) {
 
 async function PublishedStory({ slug }: { slug: string }) {
   "use cache";
-  cacheLife("hours");
+  cacheLife("seconds");
   const story = await getStory(slug, "published");
   return <StoryblokBlock block={story.content} />;
 }
