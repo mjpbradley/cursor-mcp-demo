@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { Block } from "@/.storyblok/schema/schema";
+import type { Block } from "@/content-model/schema/schema";
 
 type StoryblokAsset = Block<"hero">["image"];
 

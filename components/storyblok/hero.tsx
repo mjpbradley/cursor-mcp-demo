@@ -1,7 +1,8 @@
 import type { StoryblokBlockComponentProps } from "@storyblok/react";
-import type { Block } from "@/.storyblok/schema/schema";
+import type { Block } from "@/content-model/schema/schema";
 import { StoryblokAsset } from "@/components/storyblok/asset";
 import { StoryblokBlock } from "@/lib/storyblok/components";
+
 
 type HeroProps = StoryblokBlockComponentProps<Block<"hero">>;
 
