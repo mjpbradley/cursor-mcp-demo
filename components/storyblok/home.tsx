@@ -1,5 +1,5 @@
 import type { StoryblokBlockComponentProps } from "@storyblok/react";
-import type { Block } from "@/.storyblok/schema/schema";
+import type { Block } from "@/content-model/schema/schema";
 import { StoryblokBlock } from "@/lib/storyblok/components";
 
 type HomeProps = StoryblokBlockComponentProps<Block<"home">>;

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { StoryblokBlockComponentProps } from "@storyblok/react";
-import type { Block } from "@/.storyblok/schema/schema";
+import type { Block } from "@/content-model/schema/schema";
 import { StoryblokAsset } from "@/components/storyblok/asset";
 
 type PersonaProfileProps = StoryblokBlockComponentProps<Block<"persona_profile">>;

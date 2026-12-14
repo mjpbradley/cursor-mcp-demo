@@ -1,6 +1,6 @@
 import { createApiClient } from "@storyblok/api-client";
 import { notFound } from "next/navigation";
-import type { Schema } from "@/.storyblok/schema/schema";
+import type { Schema } from "@/content-model/schema/schema";
 
 function storyblokApi() {
   const accessToken = process.env.SB_PREVIEW_TOKEN;
